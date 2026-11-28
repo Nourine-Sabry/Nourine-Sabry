@@ -13,7 +13,7 @@
 
 ## Toolbox
 
-<img src="tool_stable.svg" alt="Periodic table of tools" width="100%">
+<img src="tool_table.svg" alt="Periodic table of tools" width="100%">
 
 <img src="helix.svg" alt="" width="100%">
 
