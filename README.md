@@ -1,5 +1,5 @@
 
-<img src="svgviewer-output.svg" alt="Nourine Sabry, Bioinformatician" width="100%">
+<img src="banner_new.svg" alt="Nourine Sabry, Bioinformatician" width="100%">
 
 <img src="helix.svg" alt="" width="100%">
 
