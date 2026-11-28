@@ -13,11 +13,7 @@
 
 ## Toolbox
 
-### **Languages** ![R](https://img.shields.io/badge/R-6E1F2A?style=flat-square&logo=r&logoColor=white) ![Python](https://img.shields.io/badge/Python-6E1F2A?style=flat-square&logo=python&logoColor=white) ![Julia](https://img.shields.io/badge/Julia-6E1F2A?style=flat-square&logo=julia&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-6E1F2A?style=flat-square&logo=gnubash&logoColor=white)
-
-### **Bioinformatics** ![DESeq2](https://img.shields.io/badge/DESeq2-545454?style=flat-square) ![limma](https://img.shields.io/badge/limma-545454?style=flat-square) ![clusterProfiler](https://img.shields.io/badge/clusterProfiler-545454?style=flat-square) ![Cytoscape](https://img.shields.io/badge/Cytoscape-545454?style=flat-square) ![PyMOL](https://img.shields.io/badge/PyMOL-545454?style=flat-square) ![AutoDock](https://img.shields.io/badge/AutoDock%2FPyRx-545454?style=flat-square)
-
-### **ML and data** ![TensorFlow](https://img.shields.io/badge/TensorFlow-545454?style=flat-square&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-545454?style=flat-square&logo=keras&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-545454?style=flat-square&logo=scikitlearn&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-545454?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-545454?style=flat-square&logo=numpy&logoColor=white)
+<img src="tool_stable.svg" alt="Periodic table of tools" width="100%">
 
 <img src="helix.svg" alt="" width="100%">
 
